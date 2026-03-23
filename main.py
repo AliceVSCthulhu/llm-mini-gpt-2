@@ -1,8 +1,12 @@
 import torch
+# 导入 PyTorch 核心库
 from torch.utils.data import Dataset, DataLoader
+# 从 PyTorch 的 torch.utils.data 模块中导入两个核心类
 
 from src.model import GPTConfig, GPT, MyDataset, maxBatchSize
+# 从自定义模块 src.model 中导入与模型相关的类与函数
 from src.train import train, eval
+# 从自定义模块 src.train 中导入训练和评估函数
 
 device = 'cuda' if torch.cuda.is_available() else 'cpu'
 config = GPTConfig()
